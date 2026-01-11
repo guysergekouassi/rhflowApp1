@@ -1,0 +1,42 @@
+import * as Notifications from 'expo-notifications';
+import * as Device from 'expo-device';
+import { Platform } from 'react-native';
+
+export class NotificationService {
+  static async initialize() {
+    if (Device.isDevice) {
+      const { status: existingStatus } = await Notifications.getPermissionsAsync();
+      let finalStatus = existingStatus;
+      
+      if (existingStatus !== 'granted') {
+        const { status } = await Notifications.requestPermissionsAsync();
+        finalStatus = status;
+      }
+      
+      if (finalStatus !== 'granted') {
+        return false;
+      }
+
+      const token = await Notifications.getExpoPushTokenAsync();
+      return token;
+    }
+
+    return null;
+  }
+
+  static async scheduleNotification(title: string, body: string, trigger = null) {
+    await Notifications.scheduleNotificationAsync({
+      content: {
+        title,
+        body,
+        sound: true,
+        priority: Notifications.AndroidNotificationPriority.HIGH,
+      },
+      trigger: trigger || null,
+    });
+  }
+
+  static async cancelAllNotifications() {
+    await Notifications.cancelAllScheduledNotificationsAsync();
+  }
+}

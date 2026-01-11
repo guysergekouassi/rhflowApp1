@@ -1,0 +1,22 @@
+// app/constants/colors.ts
+export const COLORS = {
+    TURQUOISE: '#009688',
+    ORANGE: '#FF5722',
+    DARK_GRAY: '#212121',
+    YELLOW_DCK: '#FFD600',
+    WHITE: '#FFFFFF',
+    GRAY: '#424242',
+    BACKGROUND: '#FFFFFF',
+    SUCCESS :'#4ccd59',
+    BORDER: '#EEEEEE',
+    ACCENT: '#00BCD4',
+    DANGER: '#EF5350',
+    RED: '#e00000',
+    VIOLET : '#4F46E5',
+    VIOLET_CLAIRE: '#7C3AED', 
+    BLEU_CALIRE: '#2563EB',
+    BLEU_SOFT:'#1e3a8a',
+    BLEU_MARINE: 'rgb(0, 30, 59)',
+    DARK: '#000',
+    GRAY_CLAIR:'#eae8fd',
+  };
