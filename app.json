@@ -21,7 +21,7 @@
         "backgroundColor": "#1e3a8a"
       },
       "edgeToEdgeEnabled": true,
-      "package": "com.williams.rhflow",
+        "package": "com.williams.rhflow", 
       "permissions": [
         "android.permission.CAMERA",
         "android.permission.READ_EXTERNAL_STORAGE",
