@@ -8,17 +8,37 @@
     "scheme": "rhflowclean",
     "userInterfaceStyle": "automatic",
     "jsEngine": "hermes",
+<<<<<<< HEAD
     "newArchEnabled": true,
+=======
+    "newArchEnabled": false,
+>>>>>>> 9e89bc7 (Initial commit before EAS build)
     "ios": {
       "supportsTablet": true
     },
     "android": {
+<<<<<<< HEAD
+=======
+      "versionCode": 14,
+      "compileSdkVersion": 33,
+      "targetSdkVersion": 33,
+>>>>>>> 9e89bc7 (Initial commit before EAS build)
       "adaptiveIcon": {
         "foregroundImage": "./assets/images/icon.png",
         "backgroundColor": "#1e3a8a"
       },
       "edgeToEdgeEnabled": true,
+<<<<<<< HEAD
       "package": "com.mataola.rhflow"
+=======
+      "package": "com.williams.rhflow",
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE",
+        "android.permission.ACCESS_MEDIA_LOCATION"
+      ]
+>>>>>>> 9e89bc7 (Initial commit before EAS build)
     },
     "web": {
       "bundler": "metro",
@@ -43,7 +63,11 @@
     "extra": {
       "router": {},
       "eas": {
+<<<<<<< HEAD
         "projectId": "4c95ccaa-28a8-4b42-b141-17e5d5df28a1"
+=======
+        "projectId": "f7923851-05e7-4568-b82b-0faeabc0dc42"
+>>>>>>> 9e89bc7 (Initial commit before EAS build)
       }
     }
   }
